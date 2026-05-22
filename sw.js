@@ -2,7 +2,7 @@ const CACHE = 'thai-tone-ultra-v2';
 
 const ASSETS = [
   './',
-  './thai_tone_master_ultra.html',
+  '"./index.html",',
   './manifest.json'
 ];
 
