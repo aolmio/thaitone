@@ -1,0 +1,11 @@
+{
+  "name": "Thai Tone Master Matrix Ultra",
+  "short_name": "ThaiToneUltra",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "orientation": "any",
+  "description": "Advanced Thai tone trainer with SRS, analyzer, alphabet compare and offline support.",
+  "icons": []
+}
